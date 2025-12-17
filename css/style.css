@@ -1,0 +1,48 @@
+#rack-container {
+    position: relative;
+    width: 500px;  /* match rack.png width */
+    height: 80px;  /* match rack.png height */
+}
+
+#rack-bg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#rack-tiles {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 100%;
+  height: 100%;
+}
+
+.tile {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    /* pointer-events: auto; */
+}
+
+#board-container {
+    position: relative;
+    width: 1050px; /* 15 tiles across */
+    height: 70px;
+    margin-bottom: 20px;
+}
+
+#board-bg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.board-cell {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    background-color: transparent;
+    border: none;
+}

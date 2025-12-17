@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<!--
+File: index.html
+GUI Assignment: Creating Your First Web Page
+Brandon Bui, UMass Lowell Computer Science, bbui1@cs.uml.edu
+Copyright (c) 2025 by Brandon. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+updated by BB on December 17, 2025 at 12:01 PM
+Webpage Purpose: Creates a mini version of the Scrabble board game using jpgs of the tiles themselves which allows for gameplay of a single line of scrabble.
+-->
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Mini Scrabble</title>
+        <link rel="stylesheet" type="text/css" href="css/style.css">
+        <link rel="stylesheet"
+      href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    </head>
+    <body>
+        <h1>Mini Scrabble</h1>
+        <div id = "scrabble">
+            <div id="score">
+                Score: <span id="currentScore">0</span>
+            </div>
+
+            <div id="board-container"><img src="images/setup/Scrabble_Board_OneLine.png" id = "board-bg"></div>
+
+            <div id="rack-container"><img src="images/setup/scrabble-tile-holder-406774_640.png" id = "rack-bg"><div id="rack-tiles"></div></div>
+        </div>
+
+        <button id="submitWord">Play Word</button>
+        <button id="restartGame">Restart</button>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+        <script src="js/Scrabble_Pieces_AssociativeArray_Jesse.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+    <!-- <script src="script.js"></script> -->
+</html>
